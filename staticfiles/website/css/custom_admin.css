@@ -1,0 +1,134 @@
+/* 🌑 Background général */
+body {
+    background-color: #1e2e1f;
+    color: #dcdde1;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* 🔝 Header */
+#header {
+    background-color: #2d362e;
+    border-bottom: 3px solid #18ce00;
+    padding: 15px;
+}
+#site-name a {
+    color: #18ce00;
+    font-weight: bold;
+    font-size: 24px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* 👤 Barre utilisateur (top right) */
+#user-tools {
+    background-color: #2f3640;
+    padding: 10px;
+    color: #f5f6fa;
+    border-left: 3px solid #18ce00;
+}
+
+/* 📦 Boîtes modules (dashboard) */
+.module {
+    background-color: #353b48;
+    border: 1px solid #2d3436;
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+}
+.module h2,
+.module caption {
+    background-color: #18ce00;
+    color: #ffffff;
+    padding: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 4px 4px 0 0;
+}
+
+/* 📊 Tableau de liste objets */
+#content-main table {
+    width: 100%;
+    border-collapse: collapse;
+}
+#content-main th {
+    background-color: #2d3436;
+    color: #18ce00;
+    padding: 12px;
+    text-align: left;
+}
+#content-main td {
+    background-color: #1e272e;
+    padding: 12px;
+    border-bottom: 1px solid #353b48;
+}
+
+/* 🧮 Liens */
+a {
+    color: #00cec9;
+    text-decoration: none;
+}
+a:hover {
+    color: #81ecec;
+    text-decoration: underline;
+}
+
+/* 🎛️ Boutons */
+.button,
+input[type="submit"],
+input[type="button"],
+a.button {
+    background-color: #18ce00;
+    border: none;
+    color: #ffffff;
+    font-weight: bold;
+    padding: 10px 16px;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+.button:hover,
+input[type="submit"]:hover,
+input[type="button"]:hover,
+a.button:hover {
+    background-color: #10b300;
+}
+
+/* 📝 Formulaires */
+input[type="text"],
+input[type="password"],
+textarea,
+select {
+    background-color: #10ce39;
+    color: #ffffff;
+    border: 1px solid #18ce00;
+    padding: 8px;
+    border-radius: 4px;
+    width: 100%;
+}
+
+/* 📥 Login */
+.login #container {
+    background-color: #27c52f;
+    border: 1px solid #18ce00;
+    padding: 30px;
+    border-radius: 6px;
+}
+.login h1 {
+    color: #18ce00;
+    margin-bottom: 20px;
+}
+
+/* 🔚 Footer */
+#footer {
+    background-color: #0fc067;
+    color: #b2bec3;
+    padding: 10px;
+    text-align: center;
+}
+
+body {
+    background-color: #1e272e !important;
+}
+
+#header {
+    background-color: red !important;
+}
